@@ -4,7 +4,7 @@ import { MoveLeft } from "lucide-react"
 
 export default function Sec2() {
   return (
-    <div className="flex items-center justify-center mx-10 min-[1000px]:mx-20 py-30 bg-(--bg-light) min-[1000px]:gap-20 gap-0">
+    <div className="flex items-center justify-center px-10 py-30 bg-(--bg-light) min-[1000px]:gap-20 gap-0">
      <div className="min-[1000px]:w-200 w-full flex flex-col items-center min-[1000px]:items-start justify-center">
         <h2 className="mb-10 border-r-4 border-(--gold) text-lg font-medium text-(--gold) bg-[#dca0111a] w-fit px-3 py-2 rounded-sm relative right-14 after:absolute after:w-10 after:h-px after:bg-(--gold) after:-right-13 after:top-1/2">رحلة روحانية • لمدة شهرين</h2>
         <h1 className="text-6xl font-bold mb-2 text-(--purple-royal)">رحلة</h1>
