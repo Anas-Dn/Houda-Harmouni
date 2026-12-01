@@ -17,31 +17,31 @@ export default function Testemonials() {
       <p className="text-center text-(--gold-dark) font-bold text-xs mb-6">صدى التأثير</p>
       <h1 className="text-center text-white text-4xl font-medium [text-shadow:1px_1px_5px_var(--gold)]">مشاعر حقيقية.. وقصص تحول</h1>
       <div className="overflow-hidden">
-      <div className="mt-18 flex gap-10 animate-slider-2 cursor-grab w-max">
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic1} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic2} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic3} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic4} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic5} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic6} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic7} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic8} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic9} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl"> <img src={pic10} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl"> <img src={pic11} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl"> <img src={pic12} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic1} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic2} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic3} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic4} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic5} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic6} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic7} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic8} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl "> <img src={pic9} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl" > <img src={pic10} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl" > <img src={pic11} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
-        <div className="overflow-hidden w-140 h-80 rounded-4xl" > <img src={pic12} alt="" className="w-140 h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+      <div className="mt-8 min-[760px]:mt-18 flex gap-10 animate-slider-2 cursor-grab w-max">
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic1} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic2} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic3} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic4} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic5} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic6} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic7} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic8} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic9} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl"> <img src={pic10} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl"> <img src={pic11} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl"> <img src={pic12} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic1} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic2} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic3} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic4} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic5} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic6} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic7} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic8} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl "> <img src={pic9} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl" > <img src={pic10} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl" > <img src={pic11} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
+        <div className="overflow-hidden h-60 min-[760px]:h-80 rounded-4xl" > <img src={pic12} alt="" className="h-60 min-[760px]:h-80 object-cover rounded-4xl hover:scale-105 duration-200 ease-in" /></div>
       </div>
       </div>
     </div>
