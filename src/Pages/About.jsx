@@ -8,6 +8,6 @@ export default function About() {
       <AboutHero />
       <AboutStory />
       <AboutSkills />
-    </div>
+    </div> 
   )
 }
